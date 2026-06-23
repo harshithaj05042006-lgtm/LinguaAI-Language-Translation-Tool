@@ -10,7 +10,7 @@ The application enables users to translate text between multiple languages using
 
 ## 🌐 Live Demo
 
-[Click Here to Open the Project](PASTE_YOUR_WEBSITE_LINK_HERE)
+https://smooth-lingua-flow-ai.base44.app
 
 ## ✨ Features
 
